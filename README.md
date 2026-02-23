@@ -121,7 +121,7 @@ I'm a Computer Science student passionate about building scalable, full-stack we
 
 <div align="center">
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/vipulktp26?theme=dark&font=Nunito&ext=contest)
+## ![LeetCode Stats](https://leetcard.jacoblin.cool/vipulktp26?theme=dark&font=Nunito&ext=contest)
 
 </div>
 
