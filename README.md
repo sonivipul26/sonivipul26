@@ -2,7 +2,7 @@
 
 # Vipul Soni
 
-**Full Stack Developer · MERN Stack · CS Student**
+**Data Science Student · Python & Analytics Enthusiast · CS Undergraduate**
 
 <a href="https://linkedin.com/in/vipul-soni-3447a328a" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/sonivipul26" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
@@ -15,12 +15,12 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student passionate about building scalable, full-stack web applications using the **MERN stack**. I enjoy working across the entire product lifecycle — from designing clean UIs to architecting robust backend systems.
+I'm a Computer Science student specializing in **Data Science and Analytics** — I enjoy turning raw data into clear, actionable insights and building intelligent systems that learn from it.
 
-- 🔭 Currently building production-ready **MERN stack projects**
-- 🧠 Exploring **System Design** and scalable application architecture
-- 🤖 Experimenting with **Deep Learning** for real-world classification problems
-- 📈 Consistently sharpening my **Data Structures & Algorithms** skills on LeetCode
+- 📊 Currently building **data analytics dashboards** and exploring **statistical analysis**
+- 🤖 Applying **Deep Learning** to real-world classification problems (CNNs, image-based pattern recognition)
+- 🧮 Comfortable across the data pipeline — cleaning, visualization, modeling, and reporting
+- 📈 Sharpening my **Data Structures & Algorithms** skills on LeetCode
 - 📫 Reach me at **vipulktp26@gmail.com**
 
 ---
@@ -30,25 +30,33 @@ I'm a Computer Science student passionate about building scalable, full-stack we
 <div align="center">
 
 ### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### Data Analytics & BI
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-orange?style=for-the-badge)
+![Excel](https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+### Data Science Libraries
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-### AI / ML
+### Databases & Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### AI / ML / Deep Learning
 ![TensorFlow](https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Python](https://img.shields.io/badge/CNN-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CNN](https://img.shields.io/badge/CNN-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
 
@@ -56,41 +64,42 @@ I'm a Computer Science student passionate about building scalable, full-stack we
 
 ## 🚀 Featured Projects
 
-### 📋 <a href="https://github.com/sonivipul26" target="_blank">PMS — Project Management System</a>
-> A full-stack project management application built with the MERN stack.
+### 📊 <a href="https://github.com/sonivipul26/-Power-BI-Border-Crossing-Analysis-Dashboard" target="_blank">Border Crossing Analysis Dashboard — Power BI</a>
+> A two-page interactive Power BI dashboard analyzing U.S. border crossing trends, port-level activity, and geographic distribution.
 
-- Enables teams to create, track, and manage projects and tasks
-- RESTful API backend with Express.js and MongoDB
-- Responsive React frontend with real-time state management
-- **Stack:** MongoDB · Express.js · React.js · Node.js
+- Performed data cleaning and transformation using Power Query
+- Created DAX measures to generate KPIs, border-wise comparisons, and ranked insights
+- Implemented slicers, navigation, and visualizations — trend charts, maps, tables, and gauge indicators
+- **Stack:** Power BI · Power Query · DAX
 
 ---
 
-### 🦠 <a href="https://github.com/sonivipul26" target="_blank">Malware Classification using CNN</a>
+### 🦠 <a href="https://github.com/sonivipul26/Malware-Classification-Using-CNN" target="_blank">Malware Classification using CNN</a>
 > A deep learning pipeline for detecting and classifying malware from grayscale image representations.
 
 - Converts binary malware samples into grayscale image matrices
 - Trains a Convolutional Neural Network (CNN) for multi-class classification
-- Achieves high accuracy using image-based pattern recognition
-- **Stack:** Python · TensorFlow/Keras · CNN · Deep Learning
+- Strengthened understanding of supervised learning, feature extraction, and model evaluation
+- **Stack:** Python · TensorFlow/Keras · CNN · Deep Learning · Image Processing
 
 ---
 
 ### 💱 <a href="https://github.com/sonivipul26" target="_blank">Currency Converter — Java</a>
-> A console-based currency converter application built in Java.
+> A console/GUI-based currency converter application built in Java.
 
-- Supports multiple currency conversions with live rate logic
+- Event-driven programming with Java Swing
 - Clean, modular object-oriented design
-- **Stack:** Java · OOP
+- **Stack:** Java · Swing · OOP
 
 ---
 
-### 🌐 <a href="https://github.com/sonivipul26" target="_blank">Portfolio Website</a>
-> A personal developer portfolio to showcase projects, skills, and experience.
+## 🎓 Training & Certifications
 
-- Built with React.js and Tailwind CSS
-- Responsive design across all devices
-- **Stack:** React.js · Tailwind CSS · HTML5 · CSS3
+- **Java Application Development** — Lovely Professional University *(Jun 2025 – Jul 2025)*
+  Software Development Trainee: OOPs, exception handling, collections, multithreading, Java Swing GUI
+- **Cloud Computing** — NPTEL *(Oct 2025)*
+- **Data Science Professional** — Oracle *(Sep 2025)*
+- **Mastering Java for Application Development** — Lovely Professional University *(Jul 2025)*
 
 ---
 
@@ -117,13 +126,9 @@ I'm a Computer Science student passionate about building scalable, full-stack we
 
 ---
 
-
-
----
-
 <div align="center">
 
-*"First, solve the problem. Then, write the code."*
+*"First, understand the data. Then, tell its story."*
 
 ⭐ **If you find my work interesting, feel free to star a repository!**
 
